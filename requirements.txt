@@ -1,0 +1,27 @@
+# --- Core Foundation (Locked) ---
+numpy==1.26.4
+pandas==2.2.2
+pyarrow==18.1.0  # newer builds (25.x) get blocked by Windows Smart App Control on this machine
+
+# --- Trading & Math ---
+MetaTrader5
+scikit-learn
+scipy
+numba
+llvmlite
+
+# --- Support Libraries (The missing moles) ---
+tqdm
+colorama
+python-dateutil
+pytz
+
+# --- Utilities ---
+python-dotenv
+joblib
+requests
+beautifulsoup4
+
+# --- Alt-data research (python/src/data_manager/alt_data/) ---
+pandas_ta
+xgboost

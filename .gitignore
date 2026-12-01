@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# --- Editor / OS ---
+.DS_Store
+.vscode/
+
+# --- Logs (build runs, alt-data refresh) ---
+*.log
+
+# --- Pipeline working folders (regenerated every run) ---
+data/interim/
+data/resampled/
+data/features/
+data/targets/
+data/training_ready/
+
+# Raw price history lives in the shared DAI-DataLibrary (OneDrive), not the repo;
+# data/raw/ is only a per-run staging copy
+data/raw/
+
+# Generated per-run; pushed to the library and cleaned up locally afterward
+data/backtest_reference/
+
+# --- Per-machine local settings (OneDrive library path, etc.) ---
+.nadir_local_config.json
+data/_library_scratch/
+
+# --- cot_fetcher.py's per-year cache -- regenerable from CFTC's own public
+# archive at any time, redundant with the combined cot_events.csv this
+# derives, not worth version-controlling ---
+data/alt_data/_cot_year_cache/
+
+# --- Live gauge pipeline (live_feature_pipeline.py) ---
+# Isolated scratch workspace, wiped and rebuilt every call -- never meant to persist.
+data/_live_scratch/
+# Persisted GMM bundles (DataRegimeTagger.fit_final_live_gmm) -- regenerable from
+# data/features/, and needs periodic refitting to stay current anyway, so a
+# committed snapshot would just go stale rather than being genuinely useful.
+data/regime_models/
+
+# Calendar rebuild scratch/backups (scripts/rebuild_calendar.py)
+data/calendar/_rebuild.csv
+data/calendar/*.bak
+
+# --- Generated data: build it yourself, don't commit it (source terms) ---
+data/calendar/event_history.csv
+data/calendar/event_type_stats.json
+data/alt_data/*.csv
+data/alt_data/correlated/
+data/alt_data/upcoming_events_report.md
+data/regime_models/
