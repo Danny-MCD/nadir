@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Solas33 (https://solas33.com)
+Required Notice: Copyright (c) 2026 Solas33 Atelier Limited (https://solas33.com)
 
 # PolyForm Noncommercial License 1.0.0
 

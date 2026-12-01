@@ -278,7 +278,7 @@ above are supported, using their real default paths).
 ## License
 
 NADIR is **source-available** under the
-[PolyForm Noncommercial License 1.0.0](LICENSE.md). Copyright (c) 2026 Solas33.
+[PolyForm Noncommercial License 1.0.0](LICENSE.md). Copyright (c) 2026 Solas33 Atelier Limited.
 
 - **Free** for personal use, study, research, hobby projects, and noncommercial
   organisations (charities, schools, public research bodies), including
