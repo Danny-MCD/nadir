@@ -1,3 +1,11 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5a9d6eca53c896ac74dfd5bd428a572d8f5da791444590236705cecae9f8e9ce
-size 513
+timestamp,currency,impact,event
+2024-01-05 13:30:00,USD,high,Non-Farm Payrolls
+2024-01-05 13:30:00,USD,medium,Average Hourly Earnings m/m
+2024-01-10 13:30:00,USD,high,CPI y/y
+2024-01-31 19:00:00,USD,high,FOMC Rate Decision
+2024-01-31 19:30:00,USD,high,FOMC Press Conference
+2024-02-01 12:45:00,EUR,high,ECB Rate Decision
+2024-02-01 13:30:00,EUR,high,ECB Press Conference
+2024-02-02 13:30:00,USD,high,Non-Farm Payrolls
+2024-02-13 13:30:00,USD,high,CPI y/y
+2024-03-07 12:00:00,GBP,medium,BOE Governor Bailey Speaks

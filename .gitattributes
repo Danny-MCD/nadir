@@ -1,3 +1,2 @@
-models/training_data/*.csv filter=lfs diff=lfs merge=lfs -text
-*.csv filter=lfs diff=lfs merge=lfs -text
+# Keep shell scripts LF so bash can run them after a CRLF checkout
 *.sh text eol=lf

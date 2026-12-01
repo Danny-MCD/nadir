@@ -1,3 +1,12 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9707694109122eef0a39e118c7e52e40b6f59cbc85684e8cf782af637b87d70f
-size 482
+date,description,half_day,low_liquidity
+2024-12-24,Christmas Eve,true,true
+2024-12-25,Christmas Day,false,true
+2024-12-26,Boxing Day,true,true
+2024-12-31,New Year's Eve,true,true
+2025-01-01,New Year's Day,false,true
+2025-01-20,US Martin Luther King Jr. Day,false,false
+2025-05-26,US Memorial Day,false,false
+2025-07-04,US Independence Day,false,false
+2025-09-01,UK Summer Bank Holiday,false,false
+2025-11-27,US Thanksgiving,false,true
+2025-11-28,US Day After Thanksgiving,true,true
